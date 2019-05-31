@@ -1,0 +1,1 @@
+./minimap2 -ax map-ont njo_sub.contigs.fasta b3.fastq > b3_onto_njo.sam
